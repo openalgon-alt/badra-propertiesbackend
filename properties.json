@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "imgUrl": "/properties/project-1.jpg",
+    "name": "Emerald Greens Villas",
+    "location": "North Bengaluru",
+    "price": "₹2.4 Cr onwards",
+    "tag": "Premium Villas"
+  },
+  {
+    "id": "2",
+    "imgUrl": "/properties/project-2.jpg",
+    "name": "Sunrise Plotted Estate",
+    "location": "Devanahalli",
+    "price": "₹45 L onwards",
+    "tag": "Plots"
+  },
+  {
+    "id": "3",
+    "imgUrl": "/properties/project-3.jpg",
+    "name": "Skyline Heights",
+    "location": "Whitefield",
+    "price": "₹1.2 Cr onwards",
+    "tag": "Apartments"
+  }
+]
